@@ -1,5 +1,6 @@
 var NAVTREEINDEX1 =
 {
+"classwbt_1_1base_1_1_whole_body_singleton.html#aead871ff679ac9962d2a702a689cea90":[2,0,1,0,3,5],
 "classwbt_1_1base_1_1_whole_body_singleton.html#aee4410cb5fb4cf86c3997a78b0fc4feb":[2,0,1,0,3,9],
 "classwbt_1_1base_1_1_whole_body_singleton.html#affcb7d526387045ac807b5d33af08a36":[2,0,1,0,3,3],
 "classwbt_1_1block_1_1_centroidal_momentum.html":[2,0,1,1,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "namespaceblockfactory_1_1core.html":[1,0,0,0],
 "namespacei_dyn_tree.html":[1,0,1],
 "namespaces.html":[1,0],
-"namespacewbt.html":[1,0,3],
-"namespacewbt_1_1base.html":[1,0,3,0]
+"namespacewbt.html":[1,0,3]
 };

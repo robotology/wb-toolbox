@@ -1,5 +1,6 @@
 var NAVTREEINDEX0 =
 {
+"":[1,0,2],
 "annotated.html":[2,0],
 "class_centroidal_momentum_1_1impl.html":[2,0,1,1,0,0],
 "class_centroidal_momentum_1_1impl.html#ae78a9812e6d1011202ead80915f6e8e2":[2,0,1,1,0,0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX0 =
 "classwbt_1_1base_1_1_whole_body_singleton.html#ab123f8d7801136a80ede9aa6ef7468a6":[2,0,1,0,3,10],
 "classwbt_1_1base_1_1_whole_body_singleton.html#aba4c201c1ac950d607c3f96be6bc1642":[2,0,1,0,3,12],
 "classwbt_1_1base_1_1_whole_body_singleton.html#abe927e210b44f3db3dd0f878b0c54b3b":[2,0,1,0,3,0],
-"classwbt_1_1base_1_1_whole_body_singleton.html#ac892a9fae19789681bb9af70622d96f1":[2,0,1,0,3,13],
-"classwbt_1_1base_1_1_whole_body_singleton.html#aead871ff679ac9962d2a702a689cea90":[2,0,1,0,3,5]
+"classwbt_1_1base_1_1_whole_body_singleton.html#ac892a9fae19789681bb9af70622d96f1":[2,0,1,0,3,13]
 };
