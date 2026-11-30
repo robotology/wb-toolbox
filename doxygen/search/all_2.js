@@ -32,7 +32,7 @@ var searchData=
   ['constraints_5frowmajor_46',['constraints_rowMajor',['../class_qp_oases_1_1impl.html#aef3903d68c3b020d38984fd6d1836af8',1,'QpOases::impl']]],
   ['controlboardsnames_47',['controlBoardsNames',['../class_configuration_1_1impl.html#a3e45633fb709ca72ca5d433bbdf30889',1,'Configuration::impl']]],
   ['controlledjoints_48',['controlledJoints',['../class_configuration_1_1impl.html#abe2f58e2afb0dc5874e06c649e070ef9',1,'Configuration::impl']]],
-  ['controlmodes_49',['controlModes',['../class_set_references_1_1impl.html#a3cae2954cb0ae3636541a99b2786221b',1,'SetReferences::impl']]],
+  ['controlmodes_49',['controlModes',['../class_set_references_1_1impl.html#afaee549075dcd4f6e05e4072004776b8',1,'SetReferences::impl']]],
   ['controltype_50',['controlType',['../class_set_motor_parameters_1_1impl.html#aeb65f1ee97d024a9edc2e400a9488da2',1,'SetMotorParameters::impl']]],
   ['counter_51',['counter',['../class_real_time_synchronizer_1_1impl.html#a60ddd5fb1360ea2ae365aa9e65466d1a',1,'RealTimeSynchronizer::impl']]],
   ['createrobotinterface_52',['createRobotInterface',['../classwbt_1_1base_1_1_whole_body_singleton.html#affcb7d526387045ac807b5d33af08a36',1,'wbt::base::WholeBodySingleton']]],

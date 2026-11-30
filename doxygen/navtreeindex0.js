@@ -1,6 +1,5 @@
 var NAVTREEINDEX0 =
 {
-"":[1,0,2],
 "annotated.html":[2,0],
 "class_centroidal_momentum_1_1impl.html":[2,0,1,1,0,0],
 "class_centroidal_momentum_1_1impl.html#ae78a9812e6d1011202ead80915f6e8e2":[2,0,1,1,0,0,0],
@@ -109,12 +108,12 @@ var NAVTREEINDEX0 =
 "class_set_motor_parameters_1_1impl.html#aeb65f1ee97d024a9edc2e400a9488da2":[2,0,1,1,16,0,0],
 "class_set_references_1_1impl.html":[2,0,1,1,17,0],
 "class_set_references_1_1impl.html#a163c71a9be2b9d4052287d1440c251bb":[2,0,1,1,17,0,2],
-"class_set_references_1_1impl.html#a3cae2954cb0ae3636541a99b2786221b":[2,0,1,1,17,0,1],
 "class_set_references_1_1impl.html#a4a62337ea11cacf1862bd25d0de52207":[2,0,1,1,17,0,0],
 "class_set_references_1_1impl.html#a7e5dbf7b1b8895c9c9d2ecfcb2c6ec74":[2,0,1,1,17,0,5],
 "class_set_references_1_1impl.html#ab4e7c7889d54e678fe940674fd77267c":[2,0,1,1,17,0,6],
 "class_set_references_1_1impl.html#ad996e56f911a425f311d37a095eeff0b":[2,0,1,1,17,0,4],
 "class_set_references_1_1impl.html#ae55b8765941720872b4c710bddab784a":[2,0,1,1,17,0,3],
+"class_set_references_1_1impl.html#afaee549075dcd4f6e05e4072004776b8":[2,0,1,1,17,0,1],
 "class_simulator_synchronizer_1_1impl.html":[2,0,0,0],
 "class_simulator_synchronizer_1_1impl.html":[2,0,1,1,18,0],
 "class_simulator_synchronizer_1_1impl.html":[2,0,1,1,19],
@@ -249,5 +248,6 @@ var NAVTREEINDEX0 =
 "classwbt_1_1base_1_1_whole_body_singleton.html#ab123f8d7801136a80ede9aa6ef7468a6":[2,0,1,0,3,10],
 "classwbt_1_1base_1_1_whole_body_singleton.html#aba4c201c1ac950d607c3f96be6bc1642":[2,0,1,0,3,12],
 "classwbt_1_1base_1_1_whole_body_singleton.html#abe927e210b44f3db3dd0f878b0c54b3b":[2,0,1,0,3,0],
-"classwbt_1_1base_1_1_whole_body_singleton.html#ac892a9fae19789681bb9af70622d96f1":[2,0,1,0,3,13]
+"classwbt_1_1base_1_1_whole_body_singleton.html#ac892a9fae19789681bb9af70622d96f1":[2,0,1,0,3,13],
+"classwbt_1_1base_1_1_whole_body_singleton.html#aead871ff679ac9962d2a702a689cea90":[2,0,1,0,3,5]
 };

@@ -38,9 +38,9 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"",
-"classwbt_1_1base_1_1_whole_body_singleton.html#aead871ff679ac9962d2a702a689cea90",
-"namespacewbt_1_1base.html"
+"annotated.html",
+"classwbt_1_1base_1_1_whole_body_singleton.html#aee4410cb5fb4cf86c3997a78b0fc4feb",
+"namespacewbt_1_1base.html#a04b40b965f97a8fe3e29b60e7225c00b"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';
